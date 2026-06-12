@@ -1,0 +1,6 @@
+init -y
+nodemon 
+express
+dotenv
+prisma @prisma/client 
+
