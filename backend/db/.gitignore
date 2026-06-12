@@ -1,5 +1,4 @@
 
 /generated/prisma
 
-node_module
-s
+node_modules
